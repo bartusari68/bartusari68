@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Bartu Sarı 👋
 
-<!--
-**bartusari68/bartusari68** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineering student building practical software and engineering-oriented projects.
 
-Here are some ideas to get you started:
+## 🚀 About Me
+- 🎓 Software Engineering student at Atilim University
+- 💻 Interested in backend development, embedded systems, and engineering software
+- 🧠 Focused on writing clean, maintainable code and building real-world projects
+- 🌍 Based in Ankara, Türkiye
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+- **Languages:** C, C++, Python, Java, JavaScript
+- **Tools:** Git, GitHub, VS Code, MATLAB/Simulink
+- **Currently Learning:** Backend architecture, system design, testing, and software engineering best practices
+
+## 📌 Current Focus
+- Building portfolio-ready projects
+- Improving Git/GitHub workflow
+- Strengthening problem-solving and software design skills
+
+## 📂 Featured Projects
+> I’m currently organizing and uploading my best projects. These will be pinned on my profile.
+
+- **Project 1** – Coming soon
+- **Project 2** – Coming soon
+- **Project 3** – Coming soon
+
+## 📫 Contact
+- **Email:** bartusari68@gmail.com
+- **LinkedIn:** [linkedin.com/in/bartu-sarı-ab13aa269](https://www.linkedin.com/in/bartu-sarı-ab13aa269/)
